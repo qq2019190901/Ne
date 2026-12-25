@@ -1,6 +1,2 @@
 hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55&obfsParam=&protocol=udp&insecure=1&peer=bing.com&sub_tag=K001-260618&upmbps=11&udp=true#%F0%9F%87%AB%F0%9F%87%B7FR_16%7C392KB%2Fs%7CK001-260618
 hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55&obfsParam=&protocol=udp&insecure=1&peer=&upmbps=11&disable_sni=true#%F0%9F%87%AB%F0%9F%87%B7FR_7%7C2.0MB%2Fs%7CGPT%E2%81%BA%7CNF%7CD%2B%7C33%25
-hysteria://204.202.24.20:35678?alpn=h3&auth=dongtaiwang.com&downmbps=100&obfsParam=&insecure=1&peer=&upmbps=100&disable_sni=true#%F0%9F%87%BA%F0%9F%87%B8US_47%7C1.3MB%2Fs%7CGPT%E2%81%BA%7CYT-US%7CNF%7C9%25
-hysteria://204.202.24.20:35678?alpn=h3&auth=dongtaiwang.com&downmbps=100&password=dongtaiwang.com&servername=www.bing.com&insecure=1&peer=www.bing.com&upmbps=100&x_toolall-mihomo=true#%F0%9F%87%BA%F0%9F%87%B8US_19%7C1.5MB%2Fs%7CGPT%E2%81%BA%7CYT-US%7CNF%7C9%25
-hysteria://198.200.57.142:22335?alpn=h3&auth=github.com%2FAlvin9999-newpac%2Ffanqiang&downmbps=55&obfsParam=&insecure=1&peer=bing.com&sub_tag=K001-260618&upmbps=11&udp=true#%F0%9F%87%BA%F0%9F%87%B8US_291%7C282KB%2Fs%7CK001-260618
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&type=tcp#trojan-2114995811
